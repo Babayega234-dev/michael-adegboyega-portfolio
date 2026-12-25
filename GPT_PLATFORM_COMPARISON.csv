@@ -1,0 +1,11 @@
+Platform,Category,Min_Withdrawal,Payment_Methods,Nigeria_Accessibility,Withdrawal_Fees,KYC_Required,Verification_Status
+TimeBucks,GPT / Microtasks,$3.00,AirTM; PayPal (Tremendous),Viable via AirTM,AirTM 1.5% ($0.25 min); PayPal 4%,Account settings / email,Verified
+SosoTasks,Microtasks (Local),NGN 1000,Local Bank (Paystack/Korapay),High (Native NGN),10% wallet fee,Bank name matching,Verified
+ySense,GPT / Surveys,$5.05 (Skrill) / $50-$52 (Payoneer),Payoneer; Skrill,Viable via Payoneer/Skrill,Provider FX/transfer fees,Account matching,Verified
+Freecash,GPT / Offerwalls,$25 first ($5+ after),Crypto; Gift Cards; PayPal,Viable via Crypto,PayPal 5%; Crypto network fees,Mandatory Veriff (ID + selfie),Verified
+SproutGigs,Microtasks / Gigs,$5-$10,AirTM; LTC; USDC; Payoneer; Skrill,High via AirTM/LTC,7%-20% platform/network fee,Email / account level,Verified
+Clickworker,Crowdsourcing / UHRS,EUR/USD 20,Payoneer,Viable via Payoneer,Payoneer FX/transfer fees,Tax/payment & single-owner check,Verified
+CrowdGen by Appen,AI Data Annotation,Fee-threshold rollover,Dots (Payoneer; AirTM),Viable via Payoneer/AirTM,Third-party transfer fees,OTP + ID matching,Verified
+OneForma,AI Data / Translation,$10 ($25 in some docs),Payoneer; Tipalti; PayPal ($300/yr cap),Viable via Payoneer,Provider fees,Connected payment profile,Verified
+Prolific,Academic Research,GBP 6 / USD 6,PayPal only,Not Supported (Waitlist),PayPal standard,ID verification (supported countries),Verified
+Respondent.io,B2B / User Research,None (per-study),Tremendous (Gift cards/incentives),Open but limited liquidation,5% ($1 min) fulfillment fee,Profile & researcher approval,Verified
